@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 import { AnalyzeRequestSchema } from "@/lib/schema";
 import { analyzeArticle } from "@/lib/ai-engine";
 
+export const runtime = "edge";
+
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();

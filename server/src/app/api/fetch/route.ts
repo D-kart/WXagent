@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 import { FetchRequestSchema } from "@/lib/schema";
 import { fetchArticle } from "@/lib/article-parser";
 
+export const runtime = "edge";
+
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
